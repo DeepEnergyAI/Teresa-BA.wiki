@@ -9,3 +9,6 @@ Welcome to the Teresa-BA wiki!
 * Praesentation ARIMA
   * AR | I  | MA
   * d  | p | q  
+
+3-4 Week
+* Implementierung von ARIMA auf Pytorch 
