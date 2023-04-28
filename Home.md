@@ -15,3 +15,9 @@ Welcome to the Teresa-BA wiki!
 
 5 Week
 * Implementierung von ARIMA auf Pytorch 
+
+6 Week
+* Real Data dump in use
+* Performance metric definition
+
+ 
