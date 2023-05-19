@@ -1,5 +1,5 @@
 Welcome to the Teresa-BA wiki!
-
+20.08.2023
 
 1 Week
 * ARIMA Python implementierung mit dem Framework fertig stellen 
