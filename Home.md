@@ -20,4 +20,9 @@ Welcome to the Teresa-BA wiki!
 * Real Data dump in use
 * Performance metric definition
 
+7 Week
+* ARIMA implementierung fertig
+* Install Pytorch
+* Read Paper
+
  
