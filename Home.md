@@ -24,5 +24,8 @@ Welcome to the Teresa-BA wiki!
 * ARIMA implementierung fertig
 * Install Pytorch
 * Read Paper
+8 Week
+* Plot data
+* ARIMA on data and Plot data
 
  
