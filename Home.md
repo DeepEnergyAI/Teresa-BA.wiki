@@ -29,4 +29,7 @@ Welcome to the Teresa-BA wiki!
 * Plot data
 * ARIMA on data and Plot data
 
- 
+12 Week
+* Zustandsautomat zeichnen
+* Bug fixen
+
